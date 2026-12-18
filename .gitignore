@@ -4,6 +4,10 @@
 *.txt
 /lib/
 lib64*
+/data/*
+/Scripts/
+/Lib/
 /include/
 /bin/
 pyvenv.cfg
+/__pycache__/
