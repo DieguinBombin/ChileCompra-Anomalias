@@ -1,7 +1,5 @@
-*.pdf
 *.csv
 *.xsls
-*.txt
 /lib/
 lib64*
 /data/*

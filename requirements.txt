@@ -1,0 +1,8 @@
+# --- GUI ---
+PyQt6
+
+# --- Data Processing ;p ---
+numpy
+pandas
+requests
+py7zr
